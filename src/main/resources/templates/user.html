@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+</head>
+<body>
+    <h1>User Profile</h1>
+
+    <p><strong>Name:</strong> <span th:text="${name} ?: 'Not provided'"></span></p>
+    <p><strong>Login:</strong> <span th:text="${login} ?: 'Not provided'"></span></p>
+    <p><strong>User ID:</strong> <span th:text="${id} ?: 'Not provided'"></span></p>
+    <p><strong>Email:</strong> <span th:text="${email} ?: 'Not provided'"></span></p>
+
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
+</body>
+</html>
